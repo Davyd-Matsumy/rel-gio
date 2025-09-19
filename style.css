@@ -1,0 +1,34 @@
+
+body{
+    color:rgb(255, 254, 254);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background:linear-gradient(black,rgb(10, 10, 87),blue,white);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    flex-direction: column;
+    gap:16px;
+}
+.clock{
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+.clock span{
+    font-size: 100px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.clock span:not(:last-child)::after{
+    content: ':';
+    margin-bottom: 25px;
+    color: var(--color-light);
+}
+h2 strong{
+    color:cadetblue;
+    
+}
